@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="search" name="" id="sea">
+  <div id="con">
+    <h1>one</h1>
+    <h1>two</h1>
+    <h1>three</h1>
+    <h1>four</h1>
+    <h1>five</h1>
+    <h1>six</h1>
+    <h1>seven</h1>
+    <h1>eight</h1>
+  </div>
+
+
+  <script>
+    var sea=document.getElementById("sea")
+    var c=document.getElementById("con")
+    var conlist=con.querySelectorAll("h1")
+    console.log(conlist)
+
+    sea.addEventListener("keyup",function(){
+      var enter=event.target.value.toUpperCase()
+      console.log(enter)
+
+      for(var i=0;i<conlist.length;i++){
+        if(conlist[i].textContent.toUpperCase().indexOf(enter)<0){
+          conlist[i].style.display="none"
+        }
+        else
+        {
+          conlist[i].style.display="block"
+
+        }
+      }
+
+    })
+  </script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenden</title>
+  <!--tailwind css-->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!--navbar-->
+  <nav class="p-2 bg-green-200 flex items-center justify-between shadow-md sticky top-0 z-10 ">
+    <h1 class="text-2xl">Greenden</h1>
+    <svg id="m" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+      class="size-6 w-8 md:hidden">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+    </svg>
+
+    <ul class="flex gap-10 hidden md:flex">
+
+      <a href="./index.html"><li>Home</li></a>
+      <a href="./product.html"><li>Products</li></a>
+      <a href="./contact.html"><li>Contact</li></a>
+    </ul>
+  </nav>
+
+<!--asidebar-->
+
+<section id="sidebar" class="bg-green-100 fixed z-30 right-0 top-0 transition-all duration-1000" style="width: 50%; height: 100vb; right: -50%;">
+  <div class="text-right p-5">
+    <p class="inline cursor-pointer" id="close">X</p>
+  </div>
+   <ul class="flex flex-col gap-10 items-center">
+      <a href="./index.html"><li>Home</li></a>
+      <a href="./product.html"><li>Products</li></a>
+      <a href="./contact.html"><li>Contact</li></a>
+    </ul>
+</section>
+
+  <!--show off-->
+  <div class="bg-green-200 flex justify-center gap-10">
+    <div class="p-3">
+      <p>We offer you a wide range of Artificial and Natural flowers</p>
+      <h1 class="mt-3 text-3xl">Plant for your interior</h1>
+
+      <div class="flex items-center gap-5 mt-3">
+
+        <div>
+          <a href="./product.html"><button class="bg-black text-white rounded p-1">Shop Now</button></a>
+          
+        </div>
+        <div>
+          <button class="border border-gray-400 rounded p-1 text-gray-500">Watch video</button>
+        </div>
+
+      </div>
+      <p class="mt-3">150+ plant Species | 100+ clients</p>
+    </div>
+
+    <div class="p-2 hidden md:block ">
+      <img src="./stephanie-harvey-vHkj3fX9wCk-unsplash.jpg" class="w-48">
+    </div>
+  </div>
+
+  <!--about details-->
+  <section class="p-2 mt-2 text-center">
+    <h2 class="text-2xl font-bold">About Us</h2>
+    <p>The site for those who admires beauty and hormony of the nature</p>
+
+    <div class="m-2 md:flex ">
+
+      <div class="border border-black p-2 m-2 ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-6 w-24 inline">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 0 1-2.25 2.25M16.5 7.5V18a2.25 2.25 0 0 0 2.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 0 0 2.25 2.25h13.5M6 7.5h3v3H6v-3Z" />
+        </svg>
+
+        <p>Large Assortment</p>
+        <p>We offer a wide collection of indoor plants, outdoor plants, flowering plants, succulents, and decorative pots to make your home and garden more beautiful. Our goal is to provide healthy and attractive plants for every space. Whether you are a beginner or an experienced plant lover, you can find the perfect plant that matches your needs and lifestyle.</p>
+      </div>
+
+      <div class="border border-black p-2 m-2 ">
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-6 w-24 inline">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+        </svg>
+
+        <p>Fresh and Healthy Plants</p>
+        <p>We believe that every plant brings freshness, beauty, and positive energy into our lives. We carefully select and maintain our plants to ensure good quality and healthy growth. Our plants are suitable for homes, offices, balconies, and gardens. We focus on providing fresh plants that help you create a natural and peaceful environment.</p>
+      </div>
+
+      <div class="border border-black p-2 m-2 ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-6 w-24 inline">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M14.25 9.75v-4.5m0 4.5h4.5m-4.5 0 6-6m-3 18c-8.284 0-15-6.716-15-15V4.5A2.25 2.25 0 0 1 4.5 2.25h1.372c.516 0 .966.351 1.091.852l1.106 4.423c.11.44-.054.902-.417 1.173l-1.293.97a1.062 1.062 0 0 0-.38 1.21 12.035 12.035 0 0 0 7.143 7.143c.441.162.928-.004 1.21-.38l.97-1.293a1.125 1.125 0 0 1 1.173-.417l4.423 1.106c.5.125.852.575.852 1.091V19.5a2.25 2.25 0 0 1-2.25 2.25h-2.25Z" />
+        </svg>
+
+        <p>Easy Customer Support</p>
+        <p>We make buying plants simple and convenient for everyone. Our website helps customers explore different plants, compare products, and choose their favourite ones easily. We are always ready to help customers with their questions about plant selection, care, and maintenance. Our aim is to provide a smooth shopping experience and make every customer happy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--bestseller-->
+
+  <div class="p-2 m-2 text-center">
+    <h2 class="text-2xl font-bold">Best Seller</h2>
+    <div class="grid grid-cols-2 mt-4 m-5 md:grid-cols-4">
+      <div class="m-3">
+        <img src="./abbie-newton-TFpw5veI3DA-unsplash.jpg" alt=""
+          class="w-64 inline hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Heather Plant</p>
+        <p>$50</p>
+      </div>
+      <div class="m-3">
+        <img src="./art-and-soil-bangalore-zHsWYooD42k-unsplash.jpg" alt=""
+          class="w-64 inline  hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Echeveria Succulent</p>
+        <p>$50</p>
+      </div>
+      <div class="m-3">
+        <img src="./casual-grains-9uKHa6l_MAo-unsplash.jpg" alt=""
+          class="w-64 inline  hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Ficus Bonsai</p>
+        <p>$50</p>
+      </div>
+      <div class="m-3">
+        <img src="./drakery-3d-X6latf2TFZU-unsplash.jpg" alt=""
+          class="w-64 inline  hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Moon Cactus</p>
+        <p>$50</p>
+      </div>
+      <div class="m-3">
+        <img src="./georgia-de-lotz-llsuZuurOjs-unsplash.jpg" alt=""
+          class="w-64 inline  hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Sedum Succulent</p>
+        <p>$50</p>
+      </div>
+      <div class="m-3">
+        <img src="./mahdi-rezaei-sGd5-oDEhDM-unsplash.jpg" alt=""
+          class="w-64 inline  hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Preserved Rose</p>
+        <p>$50</p>
+      </div>
+      <div class="m-3">
+        <img src="./mauro-cenci-LTrQzC5g9m0-unsplash.jpg" alt=""
+          class="w-64 inline  hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Snake Plant</p>
+        <p>$50</p>
+      </div>
+      <div class="m-3">
+        <img src="./hvnt-kCUDp77jyXg-unsplash.jpg" alt=""
+          class="w-64 inline  hover:shadow-2xl transform hover:-translate-y-2">
+        <p>Petunia Flower Plant</p>
+        <p>$50</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!--customer reviesw-->
+ 
+<section class="p-6 bg-gray-50">
+  <h2 class="text-3xl font-bold text-center mb-2">
+    Customer Reviews
+  </h2>
+
+  <p class="text-center text-gray-500 mb-8">
+    What our customers say about our plants
+  </p>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+    <!-- Review 1 -->
+    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="flex text-yellow-400 mb-4">
+        ★★★★★
+      </div>
+
+      <p class="text-gray-600 mb-6">
+        Beautiful plants and excellent quality.
+        The packaging was very good and delivery was quick.
+        Highly recommended!
+      </p>
+
+      <div class="flex items-center gap-3">
+        <div class="bg-green-200 text-green-800 w-11 h-11
+                    rounded-full flex items-center justify-center font-bold">
+          SK
+        </div>
+
+        <div>
+          <h3 class="font-bold text-gray-800">S. Kumar</h3>
+          <p class="text-sm text-gray-500">Happy Customer</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 2 -->
+    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="flex text-yellow-400 mb-4">
+        ★★★★★
+      </div>
+
+      <p class="text-gray-600 mb-6">
+        I love the collection of indoor plants.
+        The plants arrived fresh and healthy.
+        Great shopping experience!
+      </p>
+
+      <div class="flex items-center gap-3">
+        <div class="bg-green-200 text-green-800 w-11 h-11
+                    rounded-full flex items-center justify-center font-bold">
+          AP
+        </div>
+
+        <div>
+          <h3 class="font-bold text-gray-800">A. Priya</h3>
+          <p class="text-sm text-gray-500">Happy Customer</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 3 -->
+    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="flex text-yellow-400 mb-4">
+        ★★★★★
+      </div>
+
+      <p class="text-gray-600 mb-6">
+        Amazing plants at affordable prices.
+        The quality is excellent and my home
+        looks more beautiful now.
+      </p>
+
+      <div class="flex items-center gap-3">
+        <div class="bg-green-200 text-green-800 w-11 h-11
+                    rounded-full flex items-center justify-center font-bold">
+          RK
+        </div>
+
+        <div>
+          <h3 class="font-bold text-gray-800">R. Kumar</h3>
+          <p class="text-sm text-gray-500">Happy Customer</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!--newsletter-->
+  <div class="text-center p-2"m-2>
+    <h2 class="text-2xl font-bold m-2">Join our News Letter</h2>
+    <p>Singup for our email newspaper to get exclusive discounts,updates,and more</p>
+    <input type="text" class="border border-black m-2" style="width: 70%;">
+    <div class="flex justify-center m-2">
+<p class="border text-white bg-black" style="width: 20%;">Subscribe</p>
+    </div>
+    
+  </div>
+
+  <!--footer-->
+  <div class="bg-green-200 p-4">
+    <h2 class="text-2xl font-bold">Greenden</h2>
+    <p>This Greenden for Beauty with nature,make place in good vibes</p>
+    <p>&copy; 2026 Greenden.com</p>
+  </div>
+
+  <script src="./home.js"></script>
+</body>
+
+</html>
